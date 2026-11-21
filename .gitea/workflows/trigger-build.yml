@@ -24,4 +24,4 @@ jobs:
             -H "Authorization: token ${{ secrets.BUILD_REPO_TOKEN }}" \
             -H "Content-Type: application/json" \
             -d "{\"ref\":\"main\",\"inputs\":{\"source_sha\":\"${{ github.sha }}\"}}" \
-            "https://git.djeex.fr/api/v1/repos/Djeex/docudjeex-build/actions/workflows/build.yml/dispatches"
+            "https://git.djeex.fr/api/v1/repos/labeex/docudjeex-build/actions/workflows/build.yml/dispatches"
