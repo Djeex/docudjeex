@@ -251,6 +251,16 @@ export default defineNuxtConfig({
         'simple-icons:apple',
         'simple-icons:linux',
         'simple-icons:windows',
+        // vscode-icons file-type icons Docus resolves from code block
+        // filenames (e.g. ```yaml [compose.yaml]). Resolved dynamically, so
+        // the scanners can't see them, and the prerender-time lookup timed
+        // out under load (1500ms) for every one of them.
+        'vscode-icons:file-type-yaml',
+        'vscode-icons:file-type-dotenv',
+        'vscode-icons:file-type-php',
+        'vscode-icons:file-type-toml',
+        'vscode-icons:file-type-sqlite',
+        'vscode-icons:file-type-shell',
         ...contentIcons.icons,
       ])],
     },

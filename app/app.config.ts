@@ -25,7 +25,7 @@ export default defineAppConfig({
       title: 'Other dumb things',
       links: [
         {
-          icon: 'i-cib-gitea',
+          icon: 'i-brand-giteex',
           label: 'git.djeex.fr',
           to: 'https://git.djeex.fr',
           target: '_blank',
@@ -65,6 +65,12 @@ export default defineAppConfig({
         'ini': 'i-lucide-settings',
         'conf': 'i-lucide-settings',
         'service': 'i-lucide-settings',
+        // vscode-icons has no bashrc/credentials file-type icon, so the
+        // default lookup failed at build time.
+        'bashrc': 'i-vscode-icons-file-type-shell',
+        '.bashrc': 'i-vscode-icons-file-type-shell',
+        'credentials': 'i-lucide-settings',
+        '.credentials': 'i-lucide-settings',
         // Used as ::code-group tab labels when a command differs per OS.
         'macos': 'i-simple-icons-apple',
         'linux': 'i-simple-icons-linux',

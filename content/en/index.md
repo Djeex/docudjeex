@@ -47,7 +47,7 @@ Set up my homelab →
 
 :::::card
 ---
-icon: i-cib-gitea
+icon: i-brand-giteex
 title: git.djeex.fr
 to: https://git.djeex.fr
 target: _blank
