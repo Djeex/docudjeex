@@ -25,7 +25,7 @@ export default defineAppConfig({
       title: 'Other dumb things',
       links: [
         {
-          icon: 'i-cib-gitea',
+          icon: 'i-brand-giteex',
           label: 'git.djeex.fr',
           to: 'https://git.djeex.fr',
           target: '_blank',

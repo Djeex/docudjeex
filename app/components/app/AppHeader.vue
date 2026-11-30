@@ -10,7 +10,7 @@ const links = computed(() => {
   const list = []
   if (appConfig.socials?.gitea) {
     list.push({
-      'icon': 'i-simple-icons-gitea',
+      'icon': 'i-brand-giteex',
       'to': appConfig.socials.gitea,
       'target': '_blank',
       'aria-label': 'Gitea',
